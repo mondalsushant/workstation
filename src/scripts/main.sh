@@ -9,5 +9,6 @@ bash install_snap.sh
 bash perf.sh
 bash vscode.sh
 bash micro.sh
+bash font.sh
 dnf config-manager setopt google-chrome.enabled=1
 reboot

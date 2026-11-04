@@ -11,6 +11,7 @@ golang
 google-chrome-stable
 gtypist
 gvim
+ibm-plex-mono-fonts
 inkscape
 konsole
 konversation
