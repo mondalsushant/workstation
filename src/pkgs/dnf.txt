@@ -33,3 +33,4 @@ source-highlight
 vim
 vulkan-loader
 xargs
+xterm
