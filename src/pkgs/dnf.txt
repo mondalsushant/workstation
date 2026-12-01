@@ -5,8 +5,11 @@ exiftool
 fedora-workstation-repositories
 firewalld
 fuse-sshfs
+gh
 gimp
 git
+git-instaweb
+gitweb
 golang
 google-chrome-stable
 gtypist
@@ -17,6 +20,7 @@ konsole
 konversation
 ktorrent
 kwriteconfig6
+lighttpd
 lm_sensors
 make
 mesa-vulkan-drivers
