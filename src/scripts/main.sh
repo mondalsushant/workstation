@@ -18,5 +18,6 @@ bash install_snap.sh
 bash perf.sh
 bash vscode.sh
 bash micro.sh
+bash claude.sh
 bash font.sh
 reboot
