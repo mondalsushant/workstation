@@ -30,7 +30,7 @@ cd /tmp/sushant
 git clone https://github.com/mondalsushant/workstation.git mondalsushant-workstation
 cd mondalsushant-workstation/src/scripts
 chmod +x main.sh
-./main.sh
+sudo ./main.sh
 ```
 
 Uninstall

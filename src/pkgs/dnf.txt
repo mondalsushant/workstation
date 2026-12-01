@@ -11,7 +11,6 @@ git
 git-instaweb
 gitweb
 golang
-google-chrome-stable
 gtypist
 gvim
 ibm-plex-mono-fonts
@@ -28,7 +27,7 @@ nano
 neovim
 pipx
 plasma-breeze-common
-psensor
+plasma-systemmonitor
 python3
 python3-pip
 python3-pygments

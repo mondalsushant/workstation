@@ -3,10 +3,9 @@
 # SPDX-FileCopyrightText: (C) 2026 Sushant Mondal <contact@sushantmondal.com>
 
 set -euo pipefail
+source "$(dirname "$(realpath "$0")")/target_user.sh"
 dnf install -y ibm-plex-mono-fonts
-mkdir -p ~/.config/fontconfig/
-
-cat <<EOF > ~/.config/fontconfig/fonts.conf
+as_user bash -c 'mkdir -p ~/.config/fontconfig && cat > ~/.config/fontconfig/fonts.conf' <<EOF
 <?xml version="1.0"?>
 <!DOCTYPE fontconfig SYSTEM "fonts.dtd">
 <fontconfig>
@@ -17,4 +16,4 @@ cat <<EOF > ~/.config/fontconfig/fonts.conf
 </fontconfig>
 EOF
 
-fc-cache -f
+as_user fc-cache -f
